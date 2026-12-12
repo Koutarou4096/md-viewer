@@ -1,12 +1,12 @@
 # md-viewer
 
-以前制作した[md-editor](https://github.com/Koutarou4096/md-viewer)をベースに、プレビュー機能のみ実装したものです。編集機能はありません。
+以前制作した[md-editor](https://github.com/Koutarou4096/md-editor)をベースに、プレビュー機能のみ実装したものです。編集機能はありません。
 
 ローカルに保存されている`.md`ファイルや`.txt`ファイルを読み込み、画面上に表示できます。
 
 ### 使い方
 
-1. https://haruhino-k.github.io/md-editor/ にアクセスします。
+1. https://haruhino-k.github.io/md-viewer/ にアクセスします。
 2. 画面中央にある`ファイルを選ぶ`をクリックします。
 3. エクスプローラーが表示されるので、拡張子が`.md`または`.txt`のファイルを選択して開きます。
 4. 選択されたファイルが表示されます。
