@@ -6,7 +6,7 @@
 
 ### 使い方
 
-1. [https://koutarou4096.github.io/md-viewer/](https://koutarou4096.github.io/md-viewer/)にアクセスします。
+1. https://haruhino-k.github.io/md-editor/ にアクセスします。
 2. 画面中央にある`ファイルを選ぶ`をクリックします。
 3. エクスプローラーが表示されるので、拡張子が`.md`または`.txt`のファイルを選択して開きます。
 4. 選択されたファイルが表示されます。
